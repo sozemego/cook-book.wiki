@@ -6,15 +6,13 @@ Hi! This is a collection of useful knowledge related to PostgreSQL.
 create database `<name>`;
 
 ## Linux
-createdb `<name>`;
+`createdb <name>;`
 
 # Extensions
 ## Citext (case insensitive text)
-\c `<database_name>`
-
-CREATE EXTENSION citext;
+`\c <database_name>`
+`CREATE EXTENSION citext;`
 ## uuid-ossp (uuid type)
-\c `<database_name>`
-
-CREATE EXTENSION "uuid-ossp";
+`\c <database_name>`
+`CREATE EXTENSION "uuid-ossp";`
 
