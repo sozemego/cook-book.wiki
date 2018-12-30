@@ -10,9 +10,9 @@ create database `<name>`;
 
 # Extensions
 ## Citext (case insensitive text)
-`\c <database_name>`
-`CREATE EXTENSION citext;`
+`\c <database_name>
+CREATE EXTENSION citext;`
 ## uuid-ossp (uuid type)
-`\c <database_name>`
-`CREATE EXTENSION "uuid-ossp";`
+`\c <database_name>
+CREATE EXTENSION "uuid-ossp";`
 
