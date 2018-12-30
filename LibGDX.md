@@ -2,9 +2,7 @@ Some useful code snippets for LibGDX game engine.
 
 # Stage
 ## Camera and Viewport
-`
-stageCamera = OrthographicCamera()
+`stageCamera = OrthographicCamera()
 
-stageViewport = ScreenViewport(camera)
-`
+stageViewport = ScreenViewport(camera)`
 remember to override resize function and resize viewport
