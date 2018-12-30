@@ -1,0 +1,1 @@
+Some useful code snippets for LibGDX game engine.
