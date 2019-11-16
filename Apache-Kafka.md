@@ -21,3 +21,10 @@ D:\kafka_2.12-2.3.0\bin\windows
 Result ->
 
 [2019-11-16 11:37:41,199] INFO [KafkaServer id=0] started (kafka.server.KafkaServer)
+
+3. Create topic
+
+D:\kafka_2.12-2.3.0\bin\windows
+
+λ kafka-topics.bat --create --bootstrap-server localhost:9092 --replication-factor 1 --partitions 1 --topic TOPIC_NAME
+
