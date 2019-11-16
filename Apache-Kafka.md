@@ -2,6 +2,11 @@ Starting Apache Kafka (Windows)
 ----
 [Quickstart](https://kafka.apache.org/quickstart)
 
-D:\kafka_2.12-2.3.0\bin\windows
+1. Start zookeeper first
+
+kafka\bin\windows
 
 λ zookeeper-server-start.bat ../../config/zookeeper.properties
+
+Result ->
+[2019-11-16 11:00:24,077] INFO binding to port 0.0.0.0/0.0.0.0:2181 (org.apache.zookeeper.server.NIOServerCnxnFactory)
