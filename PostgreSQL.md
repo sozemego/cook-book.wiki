@@ -24,3 +24,6 @@ CREATE EXTENSION "uuid-ossp";
 
 # Generated ID
 `id INTEGER GENERATED ALWAYS AS IDENTITY UNIQUE NOT NULL`
+
+# Create new user
+<postgres>\bin\createuser.exe --interactive --pwprompt -U <db admin user name>
