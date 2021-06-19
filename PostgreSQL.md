@@ -1,7 +1,7 @@
 Hi! This is a collection of useful knowledge related to PostgreSQL.
 
 # Login as user
-./psql.exe -U <username>
+./psql.exe -U `<username>`
 
 # Create a database
 ## Windows
